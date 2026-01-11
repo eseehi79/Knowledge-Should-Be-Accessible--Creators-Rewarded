@@ -301,7 +301,6 @@
     (ok true)
   )
 )
-
 (define-public (toggle-content-status (content-id uint))
   (let (
     (content (unwrap! (get-content content-id) err-not-found))
