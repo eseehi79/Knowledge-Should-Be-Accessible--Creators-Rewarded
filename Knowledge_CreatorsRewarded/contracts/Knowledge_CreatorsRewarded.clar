@@ -334,7 +334,6 @@
     (ok true)
   )
 )
-
 ;; Tip function - users can tip creators for free content
 (define-public (tip-creator (content-id uint) (amount uint))
   (let (
