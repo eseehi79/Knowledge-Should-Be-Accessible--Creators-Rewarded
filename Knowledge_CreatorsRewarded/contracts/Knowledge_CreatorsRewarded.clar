@@ -151,7 +151,6 @@
 )
 
 ;; Public functions
-
 (define-public (create-content 
   (title (string-ascii 100))
   (description (string-utf8 500))
