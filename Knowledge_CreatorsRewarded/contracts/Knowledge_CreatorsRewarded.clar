@@ -358,7 +358,6 @@
     (ok true)
   )
 )
-
 ;; Initialize contract
 (begin
   (map-set creator-stats
