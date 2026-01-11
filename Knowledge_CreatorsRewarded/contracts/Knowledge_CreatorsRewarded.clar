@@ -282,7 +282,6 @@
     )
   )
 )
-
 (define-public (update-content-price (content-id uint) (new-price uint))
   (let (
     (content (unwrap! (get-content content-id) err-not-found))
