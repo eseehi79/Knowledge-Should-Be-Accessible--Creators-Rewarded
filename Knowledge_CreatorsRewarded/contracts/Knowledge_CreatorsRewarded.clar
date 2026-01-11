@@ -201,7 +201,6 @@
     (ok content-id)
   )
 )
-
 (define-public (access-content (content-id uint))
   (let (
     (content (unwrap! (get-content content-id) err-not-found))
